@@ -1,0 +1,2 @@
+# Goal
+The air quality advisory subscription service is a pilot program aimed at improving communication between governments and citizens during air quality events. By enabling residents to subscribe to various distribution lists there is an improved chance that they will get air quality advisory information in a timely manner on a communication platform that is convenient for them.
